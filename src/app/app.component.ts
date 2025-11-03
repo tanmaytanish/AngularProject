@@ -53,7 +53,7 @@ student: any;
   onSubmit(form: any) {
     console.log('Form Submitted!', form.value);
     this.submitted = true;
-    // alert(`Hello ${this.name}, your address has been recorded!`);
+    alert(`Hello ${this.name}, your address has been recorded!`);
   }
 
   testClick() {
